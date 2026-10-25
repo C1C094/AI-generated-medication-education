@@ -1,0 +1,24 @@
+{
+  "synthetic_case": "fictional_demo_01",
+  "draft": {
+    "topics": [
+      "follow the fictional label directions",
+      "ask a clinician about persistent symptoms"
+    ],
+    "reminders": [
+      "Keep a water bottle nearby."
+    ]
+  },
+  "reviewed_output": {
+    "topics": [
+      "follow the fictional label directions",
+      "ask a clinician about persistent symptoms"
+    ],
+    "reminders": [
+      "Store the fictional product as directed on its label."
+    ],
+    "approval_state": "approved"
+  },
+  "external_api_called": false,
+  "status": "mock_complete"
+}

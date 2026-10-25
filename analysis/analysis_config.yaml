@@ -1,0 +1,85 @@
+# Public template only. Authorized users must specify controlled inputs and sequence assignments in a private configuration.
+data_root: ../data
+inputs:
+  baseline_workbook: baseline_workbook.xlsx
+  baseline_sheet: Resident Raw Data
+  resident_questionnaire_workbook: resident_questionnaire.xlsx
+  resident_questionnaire_sheet: Form Responses 1
+  pharmacist_files:
+    - {rater_id: R1, workbook: pharmacist_1.xlsx, sheet: Form Responses 1}
+    - {rater_id: R2, workbook: pharmacist_2.xlsx, sheet: Form Responses 1}
+    - {rater_id: R3, workbook: pharmacist_3.xlsx, sheet: Form Responses 1}
+  pharmacist_rating_matrix: pharmacist_video_ratings.csv
+  revision_workbook: revision_tracking.xlsx
+  revision_sheet: Revision Tracking
+  enrollment_workbook: enrollment.xlsx
+  enrollment_sheet: Enrollment
+study:
+  analyzed_n: 62
+  sequence_counts: {Counseling-first: 31, Video-first: 31}
+  exclude_study_ids: []
+  sequence_labels: {Sequence A: Counseling-first, Sequence B: Video-first}
+resident_questionnaire:
+  id_column: participant_code
+  response_min: 1
+  response_max: 5
+  item_prefixes: ["01.", "02.", "03.", "04.", "05.", "06.", "07.", "08.", "09.", "10.", "11.", "12.", "13.", "14.", "15."]
+  domains:
+    System and Information Quality: [Q01, Q02, Q03, Q04, Q05]
+    Health Beliefs and Cognition: [Q06, Q07, Q08, Q09]
+    Motivation and Behavioral Skill: [Q10, Q11, Q12]
+    Behavioral Intention: [Q13, Q14, Q15]
+baseline:
+  repeated_header_values: []
+  allow_id_only_placeholder_rows: false
+  medication_count_corrections: []
+  header_row_zero_indexed: 0
+  participant_id_column: participant_code
+  sequence_column: Sequence
+  age_column: Age
+  sex_column: Sex
+  female_value_pattern: Female
+  education_column: Education
+  spmsq_column: SPMSQ
+  chronic_diagnoses_column: Chronic diagnoses
+  htn_column: Hypertension
+  dm_column: Diabetes
+  medication_count_column: Concurrent medications
+  polypharmacy_column: Polypharmacy
+  mobility_column: Mobility
+  fall_column: Falls
+counseling_time:
+  numeric_time_unit: minutes
+  workbook: enrollment.xlsx
+  sheet: Enrollment
+  id_column: participant_code
+  sequence_column: null
+  time_minutes_column: counseling_minutes
+  generated_time_columns: []
+  explicit_sequence_groups: {Counseling-first: [], Video-first: []}
+pharmacist_evaluation:
+  id_prefixes: []
+  response_value_maps:
+    important_omission: {"No omission": 0, "Omission": 1}
+    incorrect_information: {"No incorrect information": 0, "Incorrect information": 1}
+    ncc_merp: {"Not applicable": not_applicable, "A": A, "B": B, "C": C}
+    readiness: {"Direct use": direct_use, "Minor revision": minor_revision, "Major revision": major_revision}
+  video_id_column_pattern: video_id
+  continuous_items:
+    accuracy: "5."
+    benefit_completeness: "6."
+    risk_completeness: "7."
+    overall_clinical_quality: "8."
+    overall_usability: "9."
+    medication_record_fidelity: "10."
+    personalization: "11."
+  binary_items: {important_omission: "12.", incorrect_information: "13."}
+  categorical_items: {ncc_merp: "14.", readiness: "15."}
+pharmacist_oversight:
+  repeated_header_values: []
+  content_log_sheet: Content Modification Log
+  content_log_id_column: participant_code
+  content_log_repeated_header_values: []
+  content_log_fields: []
+  content_log_category_column: category
+  strict_correction_category_map: {}

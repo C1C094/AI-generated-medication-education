@@ -1,0 +1,7 @@
+{
+  "case_label": "fictional_demo_01",
+  "age_band": "older_adult",
+  "language": "en",
+  "medication_count": 3,
+  "fictional_conditions": ["seasonal allergies"]
+}

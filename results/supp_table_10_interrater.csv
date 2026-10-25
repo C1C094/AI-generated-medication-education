@@ -1,0 +1,12 @@
+outcome,type,method,icc,n_videos,n_raters,icc_ci95_lower,icc_ci95_upper,kappa,raw_agreement,categories
+accuracy,continuous,"ICC(2,1)",0.2334293948126804,20,3,-0.03507296887729958,0.5391911085072307,,,
+benefit_completeness,continuous,"ICC(2,1)",0.15015974440894583,20,3,-0.10828193034564178,0.46761469031246855,,,
+risk_completeness,continuous,"ICC(2,1)",-0.0513833992094859,20,3,-0.24658823533815458,0.24907934664884918,,,
+overall_clinical_quality,continuous,"ICC(2,1)",0.31181102362204727,20,3,0.031534774548542685,0.6044904095618565,,,
+overall_usability,continuous,"ICC(2,1)",0.5038402457757302,20,3,0.23466830027311475,0.7388482446739741,,,
+medication_record_fidelity,continuous,"ICC(2,1)",0.056155507559395565,20,3,-0.14035675894007574,0.3450210397954722,,,
+personalization,continuous,"ICC(2,1)",0.07617504051863866,20,3,-0.1585942656828781,0.39151595161235153,,,
+important_omission,categorical,Fleiss kappa,,20,3,,,0.21568627450980446,0.7,no; yes
+incorrect_information,categorical,Fleiss kappa,,20,3,,,0.2982456140350873,0.9,no; yes
+ncc_merp,categorical,Fleiss kappa,,20,3,,,-0.03910614525139651,0.25,A; B; C; Not applicable
+readiness,categorical,Fleiss kappa,,20,3,,,-0.004184100418410173,0.2,direct use; major revision; minor revision

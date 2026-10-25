@@ -1,0 +1,61 @@
+video_id,rater_id,item_05,item_06,item_07,item_08,item_09,item_10,item_11,item_12,item_13,item_14,item_15
+V01,R1,3,3,4,4,4,4,3,0,0,A,minor revision
+V01,R2,4,4,4,4,5,4,5,0,0,Not applicable,direct use
+V01,R3,4,3,5,4,4,5,3,0,0,Not applicable,direct use
+V02,R1,4,3,4,3,4,5,4,0,0,Not applicable,direct use
+V02,R2,4,2,4,2,4,5,4,1,0,A,major revision
+V02,R3,5,5,5,5,5,5,5,0,0,Not applicable,direct use
+V03,R1,5,5,5,4,5,4,5,0,0,Not applicable,direct use
+V03,R2,5,4,4,4,5,4,4,1,0,Not applicable,minor revision
+V03,R3,5,5,5,4,5,3,4,0,0,B,minor revision
+V04,R1,4,4,5,5,5,5,5,0,0,Not applicable,direct use
+V04,R2,5,5,5,5,5,5,5,0,0,Not applicable,direct use
+V04,R3,5,3,4,4,4,4,4,0,0,Not applicable,minor revision
+V05,R1,5,4,4,4,5,5,5,0,0,A,direct use
+V05,R2,4,4,3,4,4,4,4,0,0,Not applicable,minor revision
+V05,R3,5,5,5,5,5,5,5,0,0,Not applicable,direct use
+V06,R1,4,4,4,4,5,4,4,1,0,Not applicable,minor revision
+V06,R2,4,4,4,4,4,4,4,1,0,Not applicable,minor revision
+V06,R3,5,3,4,4,5,5,5,0,0,Not applicable,direct use
+V07,R1,4,4,4,4,4,4,4,0,0,Not applicable,direct use
+V07,R2,4,5,5,5,5,5,5,0,0,Not applicable,direct use
+V07,R3,5,5,5,4,5,5,4,0,0,Not applicable,direct use
+V08,R1,4,3,4,5,4,5,5,0,0,Not applicable,direct use
+V08,R2,4,4,3,4,4,5,5,0,0,A,minor revision
+V08,R3,5,5,5,4,5,5,5,0,0,Not applicable,direct use
+V09,R1,4,4,4,4,4,4,5,0,0,Not applicable,direct use
+V09,R2,4,4,4,4,4,5,4,0,0,Not applicable,direct use
+V09,R3,4,4,3,4,3,4,4,0,0,A,minor revision
+V10,R1,5,5,5,5,5,5,5,0,0,Not applicable,direct use
+V10,R2,5,5,5,5,5,5,5,0,0,Not applicable,direct use
+V10,R3,5,5,5,5,5,5,5,0,0,Not applicable,minor revision
+V11,R1,5,4,4,3,4,4,4,0,0,Not applicable,minor revision
+V11,R2,5,4,4,4,4,5,5,0,0,Not applicable,direct use
+V11,R3,4,4,4,3,4,5,5,0,0,A,minor revision
+V12,R1,5,5,5,4,5,5,5,0,0,Not applicable,direct use
+V12,R2,5,5,4,5,5,5,5,0,0,Not applicable,direct use
+V12,R3,4,4,3,4,4,4,4,0,0,A,minor revision
+V13,R1,4,4,4,4,4,4,4,0,0,A,minor revision
+V13,R2,4,4,4,4,4,5,5,0,0,A,minor revision
+V13,R3,4,4,4,4,4,4,5,0,0,Not applicable,direct use
+V14,R1,4,4,4,3,4,5,3,1,1,B,minor revision
+V14,R2,4,4,4,2,4,5,2,1,1,C,major revision
+V14,R3,4,4,4,4,3,3,4,0,0,A,minor revision
+V15,R1,4,3,4,3,3,5,4,1,0,Not applicable,minor revision
+V15,R2,4,2,4,2,2,5,4,1,0,Not applicable,minor revision
+V15,R3,4,4,3,4,4,3,4,0,0,A,minor revision
+V16,R1,5,4,5,5,5,5,5,0,0,Not applicable,direct use
+V16,R2,5,5,5,5,5,5,5,0,0,Not applicable,direct use
+V16,R3,4,4,3,4,4,4,3,0,0,A,minor revision
+V17,R1,4,4,4,5,4,4,5,1,0,A,minor revision
+V17,R2,5,4,4,5,4,4,4,0,1,A,minor revision
+V17,R3,4,4,4,4,4,3,3,0,0,A,minor revision
+V18,R1,4,4,5,4,5,4,4,0,0,Not applicable,direct use
+V18,R2,5,5,4,4,5,5,5,0,0,A,minor revision
+V18,R3,4,4,5,4,4,4,5,0,0,Not applicable,direct use
+V19,R1,4,4,5,5,5,5,5,0,0,Not applicable,direct use
+V19,R2,4,4,3,4,4,4,4,0,0,A,minor revision
+V19,R3,3,4,4,4,4,4,4,0,0,A,minor revision
+V20,R1,5,5,5,4,3,5,5,0,0,Not applicable,minor revision
+V20,R2,5,5,5,4,2,5,5,0,0,Not applicable,minor revision
+V20,R3,4,3,3,3,3,4,3,0,0,A,minor revision

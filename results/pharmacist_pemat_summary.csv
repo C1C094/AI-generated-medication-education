@@ -1,0 +1,3 @@
+outcome,item_numbers,positive_responses,applicable_denominator,not_applicable_excluded_n,missing_n,percentage,scoring_rule
+Comprehensibility_items_1_to_3,1;2;3,170,171,9,0,99.41520467836257,positive / (positive + negative); not-applicable excluded
+Actionability_item_4,4,53,54,6,0,98.14814814814815,positive / (positive + negative); not-applicable excluded

@@ -1,0 +1,8 @@
+outcome,positive_rating_n,rating_denominator,rating_percent,videos_with_at_least_1_positive_rater,videos_with_at_least_2_positive_raters,videos_with_3_positive_raters,unique_videos_n
+Clinically important omission,9,60,15.0,6,3,0,20
+Incorrect information,3,60,5.0,2,1,0,20
+Readiness: direct use,28,60,46.666666666666664,16,11,1,20
+Readiness: minor revision,30,60,50.0,18,9,3,20
+Readiness: major revision,2,60,3.3333333333333335,2,0,0,20
+NCC MERP B,2,60,3.3333333333333335,2,0,0,20
+NCC MERP C,1,60,1.6666666666666667,1,0,0,20

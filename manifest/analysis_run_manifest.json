@@ -1,0 +1,58 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-10-25T08:18:32.271961+00:00",
+  "completed_at_utc": "2026-10-25T08:18:35.302792+00:00",
+  "python_version": "3.12.3",
+  "platform": "Linux-5.14.0-611.49.1.el9_7.x86_64-x86_64-with-glibc2.39",
+  "packages": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "PyYAML": "6.0.3",
+    "matplotlib": "not installed; Figure 5 generated as SVG with the standard library"
+  },
+  "inputs_sha256": {
+    "baseline": "560cd8ec4e2cd6c459f77b99e5ebcc0dce80c25fcebbef0665cb6f11168edf21",
+    "resident_questionnaire": "22ad14ddb7511ca0a091b6cd599e08d0d5bd537b44e617984605e408c54cc29c",
+    "revision_tracking": "27cca910ac94511910122b3a3bee9a7049eb6c4fc05d8ac8a1e1300c99b8f203",
+    "counseling_time": "660c9297a25334386036b6dd43bdd668c023808658b0f67f6ede0705a5925141",
+    "pharmacist_form_1": "cff304bf1f235dc5a341c6a8f091a822c48e0fdb9ef8e15e158a29a542d66011",
+    "pharmacist_form_2": "129f79115e2d080dbd3e377ac4c4d1bfccba0ff7711c1faad1f6e097cb92fe8e",
+    "pharmacist_form_3": "c6879df9fa2d07091be7a3b48cd577ae6efe9ac9ab908cb92081752d8b107fa4",
+    "pharmacist_video_rating_matrix": "e107dfd1fec317be474066496be2ec3c042b7ec22f1997c3048bccbee8bfa112"
+  },
+  "controlled_configuration_sha256": "b4ed8f0d4b4c62bef6fe2920c5a3985e958a3b1e415e04ee365460ad17290765",
+  "input_paths_recorded": false,
+  "participant_mapping_recorded": false,
+  "analysis_code_sha256": {
+    "analysis/run_publication_analysis.py": "ee52ea79f8b82f1247d042217de8c0795075baea403c483875c369a8c9fd8d1a",
+    "analysis/src/__init__.py": "62bf7390990d7dcc1a506141ff29fb29bf87f2ed83f8d8806043534d1ca96071",
+    "analysis/src/baseline.py": "5bff44cdd57e07a557c46fdc03480581055cb6ce5c1c6c9433bec2cb2e4fefbc",
+    "analysis/src/common.py": "5b3db93155a9b8e744f402ff6e19447eef2b984a01d248ae0487f80f3cab8111",
+    "analysis/src/counseling_time.py": "5ca0b82888e0d7f2cd10135f16883d725249ae1752e80ade2aee7cde268e9601",
+    "analysis/src/data_validation.py": "594487a9d015c102b4ab62495e128001d6d01bed9269682e292003bed5393ca8",
+    "analysis/src/interrater.py": "78c9063d471fd3de70c97f9a244e89e2ba78bb0ba1eabec0a71e9bd3e174df64",
+    "analysis/src/matched_analysis.py": "161b138cb0b20be0d5a118d1fa17e31d2240755fd35c5a86a4496c7bf75acced",
+    "analysis/src/pharmacist_evaluation.py": "01a1d52a8a0cc12b6ce44ad8b15a9c477784fcd0ee40ee6290e84cef313c57c6",
+    "analysis/src/pharmacist_oversight.py": "286044a64ca0f70313108cd31970a9d24f2d6f3dcfc45a7f267f02dfd824b6d4",
+    "analysis/src/pharmacist_video_level.py": "db558b41a130e75955fffaef912aace89a296bdff06f72427ecb9120555931aa",
+    "analysis/src/resident_questionnaire.py": "471a3c18acb11f693c8760d8eed7baf250e562201443a190ab0f88fce7d34be0"
+  },
+  "outputs_sha256": {
+    "results/table1_baseline.csv": "ae158bb96ab2cbd948e63dbfac4e443807dbde6b07666942a8a441d956929500",
+    "results/counseling_time_primary.csv": "73b037e5137e5978683f51e3b5cbcfa9e4e95141bf917cdb784f322c7b8846d1",
+    "results/resident_questionnaire_results.csv": "3fe9c4e326d7ceec023bdc53e3c173b82b04d94c7af5c57e83ccbfd3ae19d8be",
+    "results/pharmacist_evaluation.csv": "14f6800c263fb6606248dd3629420e1439c41084e85fc3841a1379482c62987b",
+    "results/table2_pharmacist_oversight.csv": "bfc2dca43f757213e8bce82376645f2b30771209754cb660b64a618bf2bb175e",
+    "results/resident_questionnaire_by_sequence.csv": "f9e1b49862deaee1c1a7016746566d7b72b9c79c1b08700b0f0512ceec13b7c4",
+    "results/pharmacist_pemat_summary.csv": "d46fef7aecffb07ca410985b38928f06341e86f2a5901bbc3b3f4dbb6d60d568",
+    "results/supp_table_11_counseling_time_models.csv": "7d945c94a891238d7d6e66bd7790456061c103d1c022f916e30a30072263e0ca",
+    "results/supp_table_10_interrater.csv": "10234e308901eec1fa0fdd6bf30d8551de8bbd7ff5843c5374292113f585039a",
+    "results/resident_pharmacist_correlation.csv": "ea87d04c1dae4a2d0b3be2afcd7b7556d133f95bfd7fada02368698685717ac3",
+    "results/supp_table_9_concerns_readiness.csv": "7d30d1409b76cffb82ac04757826904877377716a51516727b0af32c6d0208a9",
+    "figures/Figure_5_questionnaire_domains.svg": "89c6850a80bbe374dc985062732ac382996f7ea5b8d9c23f41a7855f2e1d1e6d",
+    "supplementary_data/Supplementary_Data_1.csv": "7c61b06c9b25d275a235c2f19573c49e8801da03fc0ed3eddbee2e66832a6acb"
+  },
+  "analysis_script": "analysis/run_publication_analysis.py"
+}

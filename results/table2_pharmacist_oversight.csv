@@ -1,0 +1,10 @@
+outcome,numerator,denominator,percent,median,iqr_lower,iqr_upper
+Modified drafts,34,62,54.83870967741935,,,
+Approved unchanged,28,62,45.16129032258065,,,
+Final pharmacist approval,62,62,100.0,,,
+Review cycles among modified drafts,,34,,3.0,2.0,3.75
+Clinical or safety wording modified,31,34,91.17647058823529,,,
+Medication selection modified,29,34,85.29411764705883,,,
+Individualized reminder modified,26,34,76.47058823529412,,,
+Factual or clinical content modified,18,34,52.94117647058823,,,
+Medication image modified,10,34,29.41176470588235,,,

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/*
+!data/README_DATA.md
+data/private_*.yaml
+data/private_*.yml
+manifest/*private*

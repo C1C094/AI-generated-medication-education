@@ -1,0 +1,9 @@
+# Python 3.12.x
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.10.8
+openpyxl==3.1.5
+PyYAML==6.0.3
+patsy==1.0.3
