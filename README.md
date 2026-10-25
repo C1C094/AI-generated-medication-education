@@ -49,7 +49,7 @@ Pharmacist quality-score confidence intervals use a video-cluster bootstrap: vid
 
 Continuous inter-rater reliability is reported as ICC(2,1), with ANOVA-based 95% confidence intervals. Categorical response labels in `supp_table_10_interrater.csv` are translated to English for display; the underlying response mapping and agreement calculations are unchanged.
 
-`Supplementary_Data_1.csv` contains 60 pharmacist ratings with videos recoded as V01–V20 and raters as R1–R3; it includes items 5–15 only. Source rating workbooks and all crosswalks are excluded.
+`Supplementary_Data_1.csv` contains 60 pharmacist ratings with videos recoded as V01–V20 and raters as R1–R3; it includes items 1–15 (items 1–4 coded as agree, disagree, or not present in this video). Source rating workbooks and all crosswalks are excluded.
 
 ## Synthetic demonstration
 

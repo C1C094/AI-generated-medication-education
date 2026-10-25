@@ -52,7 +52,7 @@
     "results/resident_pharmacist_correlation.csv": "ea87d04c1dae4a2d0b3be2afcd7b7556d133f95bfd7fada02368698685717ac3",
     "results/supp_table_9_concerns_readiness.csv": "7d30d1409b76cffb82ac04757826904877377716a51516727b0af32c6d0208a9",
     "figures/Figure_5_questionnaire_domains.svg": "89c6850a80bbe374dc985062732ac382996f7ea5b8d9c23f41a7855f2e1d1e6d",
-    "supplementary_data/Supplementary_Data_1.csv": "7c61b06c9b25d275a235c2f19573c49e8801da03fc0ed3eddbee2e66832a6acb"
+    "supplementary_data/Supplementary_Data_1.csv": "0459202df2ead9d02f891c073a80481e8cfbe3b48302240c9545e7eea221a928"
   },
   "analysis_script": "analysis/run_publication_analysis.py"
 }

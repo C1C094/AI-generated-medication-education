@@ -398,8 +398,46 @@ def _supplementary_ratings(config: dict) -> None:
     safe["video_id"] = safe.video_id.astype(str).map(vmap)
     safe["rater_id"] = safe.rater_id.astype(str).map(rmap)
     safe = safe.rename(columns={column: f"item_{index:02d}" for index, column in enumerate(columns[2:], 5)})
+    pemat = _pemat_items_by_rating(config)
+    pemat["video_id"] = pemat.video_id.astype(str).map({value: f"V{index:02d}" for index, value in
+                                                        enumerate(sorted(pemat.video_id.astype(str).unique()), 1)})
+    safe = safe.merge(pemat, on=["video_id", "rater_id"], how="left", validate="1:1")
+    if safe[[f"item_{number:02d}" for number in range(1, 5)]].isna().any().any():
+        raise ValueError("Items 1-4 could not be aligned with the rating matrix; no values were guessed.")
+    safe = safe[["video_id", "rater_id", *[f"item_{number:02d}" for number in range(1, 16)]]]
     safe = safe.sort_values(["video_id", "rater_id"]).reset_index(drop=True)
     safe.to_csv(PACKAGE_ROOT / "supplementary_data/Supplementary_Data_1.csv", index=False)
+
+
+def _pemat_items_by_rating(config: dict) -> pd.DataFrame:
+    """Items 1-4 (agree / disagree / not present in this video) per video and rater, coded labels only."""
+    from src.common import normalize_ids
+    labels = {"同意": "agree", "不同意": "disagree", "本片不涉及此元素": "not present in this video"}
+    pcfg = config["pharmacist_evaluation"]
+    frames = []
+    for item in config["inputs"]["pharmacist_files"]:
+        raw = pd.read_excel((common.ROOT / config["data_root"] / item["workbook"]).resolve(), sheet_name=item["sheet"])
+        id_column = [column for column in raw.columns if pcfg["video_id_column_pattern"] in str(column)]
+        id_column = id_column[0] if id_column else raw.columns[2 if "電子郵件地址" in raw.columns else 1]
+        frame = pd.DataFrame({"video_id": normalize_ids(raw[id_column], "pharmacist_" + item["rater_id"],
+                                                        pcfg.get("id_prefixes", [])),
+                              "rater_id": item["rater_id"]})
+        for number in range(1, 5):
+            matches = [column for column in raw.columns if str(column).strip().startswith(f"{number}.")]
+            if len(matches) != 1:
+                raise ValueError("PEMAT item columns must be uniquely identifiable; no result was guessed.")
+            answer = raw[matches[0]].astype("string").str.strip()
+            if not answer.isin(list(labels) + list(labels.values())).all():
+                raise ValueError("PEMAT contains an unmapped response option.")
+            frame[f"item_{number:02d}"] = answer.replace(labels)
+        frames.append(frame)
+    result = pd.concat(frames, ignore_index=True)
+    understand = result[["item_01", "item_02", "item_03"]].stack()
+    action = result["item_04"]
+    if ((understand == "agree").sum(), understand.isin(["agree", "disagree"]).sum(),
+            (action == "agree").sum(), action.isin(["agree", "disagree"]).sum()) != (170, 171, 53, 54):
+        raise ValueError("Items 1-4 did not reproduce 170/171 and 53/54.")
+    return result
 
 
 def _run_manifest(config_path: Path, config: dict, status: str, started: datetime) -> None:
